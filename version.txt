@@ -1,0 +1,4 @@
+prototype: ai-reporting-flows
+source: v2-front@2ae7a07451ab205eec0bdb0c79809017cda59df6 on prototypes
+built: 2026-12-03T11:36:04Z
+by: Martin Kulhanek
