@@ -1,0 +1,4 @@
+prototype: ai-reporting-preview
+source: v2-front@954ed6a8cf5d8bbc5fe5eda5decbb9c3202c62f0 on prototypes
+built: 2026-12-17T17:23:37Z
+by: Martin Kulhanek
